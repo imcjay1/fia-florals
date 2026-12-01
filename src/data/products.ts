@@ -71,12 +71,12 @@ export const products: Product[] = [
     kind: 'one-off',
     primary: { legend: 'Size', choices: sizes },
     options: [
-      { key: 'Small', price: '£50', stripe: '' },
-      { key: 'Medium', price: '£75', stripe: '' },
-      { key: 'Large', price: '£90', stripe: '' },
+      { key: 'Small', price: '£50', stripe: 'https://buy.stripe.com/9B628rdcW0fb4K48s49AA00' },
+      { key: 'Medium', price: '£75', stripe: 'https://buy.stripe.com/5kQ8wP1uee615O8fUw9AA01' },
+      { key: 'Large', price: '£90', stripe: 'https://buy.stripe.com/7sYcN5b4Od1X90k0ZC9AA02' },
     ],
     showPalette: true,
-    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. At checkout you'll add the address, the date you need them and your card message.",
+    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. Delivery further afield starts from £5 and isn't charged at checkout, I'll confirm it with you after you order. At checkout you'll add the address, the date you need them and your card message.",
     seo: {
       title: 'Hand-tied bouquets — flower delivery in Manchester',
       description:
@@ -102,12 +102,12 @@ export const products: Product[] = [
     kind: 'one-off',
     primary: { legend: 'Size', choices: sizes },
     options: [
-      { key: 'Small', price: '£50', stripe: '' },
-      { key: 'Medium', price: '£75', stripe: '' },
-      { key: 'Large', price: '£90', stripe: '' },
+      { key: 'Small', price: '£50', stripe: 'https://buy.stripe.com/4gM3cv3Cm1jf1xS5fS9AA03' },
+      { key: 'Medium', price: '£75', stripe: 'https://buy.stripe.com/dRm7sL7SC7HD3G04bO9AA04' },
+      { key: 'Large', price: '£90', stripe: 'https://buy.stripe.com/bJe9ATdcW9PL7Wg6jW9AA05' },
     ],
     showPalette: true,
-    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. At checkout you'll add the address, the date you need it and your card message.",
+    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. Delivery further afield starts from £5 and isn't charged at checkout, I'll confirm it with you after you order. At checkout you'll add the address, the date you need it and your card message.",
     seo: {
       title: 'Vase arrangements — Manchester florist',
       description:
@@ -136,19 +136,19 @@ export const products: Product[] = [
       choices: [{ label: 'Weekly' }, { label: 'Fortnightly' }, { label: 'Monthly' }],
     },
     options: [
-      { key: 'Small|Weekly', price: '£30', stripe: '' },
-      { key: 'Small|Fortnightly', price: '£30', stripe: '' },
-      { key: 'Small|Monthly', price: '£30', stripe: '' },
-      { key: 'Medium|Weekly', price: '£40', stripe: '' },
-      { key: 'Medium|Fortnightly', price: '£40', stripe: '' },
-      { key: 'Medium|Monthly', price: '£40', stripe: '' },
-      { key: 'Large|Weekly', price: '£50', stripe: '' },
-      { key: 'Large|Fortnightly', price: '£50', stripe: '' },
-      { key: 'Large|Monthly', price: '£50', stripe: '' },
+      { key: 'Small|Weekly', price: '£30', stripe: 'https://buy.stripe.com/bJebJ1a0KbXTb8s6jW9AA06' },
+      { key: 'Small|Fortnightly', price: '£30', stripe: 'https://buy.stripe.com/aFabJ1dcWbXTccw8s49AA09' },
+      { key: 'Small|Monthly', price: '£30', stripe: 'https://buy.stripe.com/3cI6oH5Ku9PLfoI5fS9AA0c' },
+      { key: 'Medium|Weekly', price: '£40', stripe: 'https://buy.stripe.com/3cI14na0K0fbccw9w89AA07' },
+      { key: 'Medium|Fortnightly', price: '£40', stripe: 'https://buy.stripe.com/5kQ6oHfl42nja4odMo9AA0a' },
+      { key: 'Medium|Monthly', price: '£40', stripe: 'https://buy.stripe.com/14A28r4Gq3rn1xS7o09AA0d' },
+      { key: 'Large|Weekly', price: '£50', stripe: 'https://buy.stripe.com/7sY7sL7SC1jf6Sc9w89AA08' },
+      { key: 'Large|Fortnightly', price: '£50', stripe: 'https://buy.stripe.com/00w14nc8S4vrccw0ZC9AA0b' },
+      { key: 'Large|Monthly', price: '£50', stripe: 'https://buy.stripe.com/cNi8wPdcW5zv7WgdMo9AA0e' },
     ],
     showPalette: false,
     checkoutNote:
-      "Prices are per delivery: Small £30, Medium £40, Large £50, whichever frequency you choose. Deliveries are on a Friday or a Monday, free in Denton, with collection and further delivery available. Billing repeats automatically at the frequency you pick.",
+      "Prices are per delivery: Small £30, Medium £40, Large £50, whichever frequency you choose. Deliveries are on a Friday or a Monday, free in Denton or collected from my studio. Delivery further afield starts from £5 and I'll confirm it with you after you sign up. Billing repeats automatically at the frequency you pick.",
     seo: {
       title: 'Flower subscription Manchester — weekly, fortnightly or monthly',
       description:
@@ -167,9 +167,9 @@ export const products: Product[] = [
     images: [{ src: wreath, alt: 'Two friends holding the Christmas wreaths they made at a Fia Florals workshop' }],
     kind: 'voucher',
     primary: { legend: 'Voucher', choices: [{ label: 'Choose your amount', note: '£50 to £150' }] },
-    options: [{ key: 'Choose your amount', price: '£50–£150', stripe: '' }],
+    options: [{ key: 'Choose your amount', price: '£50–£150', stripe: 'https://buy.stripe.com/eVq14n3Cm1jf1xSdMo9AA0f' }],
     showPalette: false,
-    checkoutNote: 'Enter the amount and the recipient’s name at checkout. Your voucher code arrives by email.',
+    checkoutNote: 'Choose an amount from £50 to £150 and add the recipient’s name at checkout, and I’ll email the voucher to you.',
     seo: {
       title: 'Flower & workshop gift vouchers — Fia Florals Manchester',
       description:
