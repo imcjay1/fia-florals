@@ -183,7 +183,7 @@ export const getProduct = (slug: string) => products.find((p) => p.slug === slug
 /** Lowest price label across a product's options, for "From £x" on cards. Empty when no prices set. */
 export const fromPrice = (p: Product) => {
   const nums = p.options
-    .map((o) => parseFloat(o.price.replace(/[^0-9.]/g, '')))
+    .map((o) => parseFloat((o.price.match(/[0-9]+(?:\.[0-9]+)?/) || [''])[0]))
     .filter((n) => !Number.isNaN(n));
   return nums.length ? `From £${Math.min(...nums).toFixed(nums.some((n) => n % 1) ? 2 : 0)}` : '';
 };
