@@ -76,7 +76,7 @@ export const products: Product[] = [
       { key: 'Large', price: '£90', stripe: 'https://buy.stripe.com/7sYcN5b4Od1X90k0ZC9AA02' },
     ],
     showPalette: true,
-    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. Delivery further afield starts from £5 and isn't charged at checkout, I'll confirm it with you after you order. At checkout you'll add the address, the date you need them and your card message.",
+    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). At checkout you'll choose collection from my Denton studio or delivery (free in Denton, £5 to Tameside or Stockport, £7 to Manchester, £10 to North or South Manchester), then add the address, the date you need them and your card message.",
     seo: {
       title: 'Hand-tied bouquets — flower delivery in Manchester',
       description:
@@ -107,7 +107,7 @@ export const products: Product[] = [
       { key: 'Large', price: '£90', stripe: 'https://buy.stripe.com/bJe9ATdcW9PL7Wg6jW9AA05' },
     ],
     showPalette: true,
-    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. Delivery further afield starts from £5 and isn't charged at checkout, I'll confirm it with you after you order. At checkout you'll add the address, the date you need it and your card message.",
+    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). At checkout you'll choose collection from my Denton studio or delivery (free in Denton, £5 to Tameside or Stockport, £7 to Manchester, £10 to North or South Manchester), then add the address, the date you need it and your card message.",
     seo: {
       title: 'Vase arrangements — Manchester florist',
       description:
