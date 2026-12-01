@@ -54,7 +54,15 @@ export const businessQuote = {
 export const faqs = [
   {
     q: 'Do you deliver or can I collect?',
-    a: 'Both. Choose delivery or collection when you order, and pick the date you need your flowers.',
+    a: 'Both. Delivery is free in Denton, from £5 to Tameside and Stockport, from £7 to Manchester and from £10 to South and North Manchester (the exact cost is confirmed with your order). Or collect from my studio in Denton at a time we agree.',
+  },
+  {
+    q: 'How much notice do you need?',
+    a: 'Please order bouquets at least 48 hours ahead. I can’t take same-day or next-day orders, because every bouquet is made to order.',
+  },
+  {
+    q: 'How much are your bouquets?',
+    a: 'Hand-tied bouquets and vase arrangements are £50 small, £75 medium and £90 large. Subscriptions are £30, £40 or £50 per delivery.',
   },
   {
     q: 'Can I choose the flowers in my bouquet?',
@@ -62,7 +70,7 @@ export const faqs = [
   },
   {
     q: 'How do flower subscriptions work?',
-    a: 'Choose a hand-tied bouquet or a vase arrangement, pick your size, then weekly, fortnightly or monthly, and delivery or collection. With a vase subscription the vase is swapped at every delivery.',
+    a: 'Choose a hand-tied bouquet or a vase arrangement, pick your size (£30, £40 or £50 per delivery), then weekly, fortnightly or monthly, on a Friday or a Monday. Delivery is free in Denton, with collection and further delivery available. With a vase subscription the vase is swapped at every delivery.',
   },
   {
     q: 'Do I need any experience for a workshop?',
@@ -74,7 +82,19 @@ export const faqs = [
   },
   {
     q: 'Do you do wedding flowers?',
-    a: 'Yes, from bridal bouquets and buttonholes to table and ceremony flowers. My diary is open for weddings all year round — check your date on the weddings page.',
+    a: 'Yes, from bridal bouquets and buttonholes to table and ceremony flowers. My diary for 2027 is fully open — check your date on the weddings page.',
+  },
+  {
+    q: 'What if I can’t make my workshop?',
+    a: 'Give me at least 48 hours’ notice and you’ll get a full refund. With less than 48 hours’ notice, I’ll move you to another workshop date.',
+  },
+  {
+    q: 'What if I’m not happy with my flowers?',
+    a: 'Just let me know and I’ll make you a free replacement.',
+  },
+  {
+    q: 'How much are gift vouchers?',
+    a: 'Gift vouchers start from £50 and can be spent on bouquets, subscriptions or a workshop.',
   },
   {
     q: 'Can I add a card message?',

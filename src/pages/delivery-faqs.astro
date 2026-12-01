@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { faqs } from '../data/content';
-import { business } from '../data/site';
+import { business, delivery } from '../data/site';
 const schema = [{
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
@@ -9,7 +9,7 @@ const schema = [{
 ---
 <Base
   title="Delivery, collection & FAQs"
-  description="How delivery and collection work at Fia Florals, Manchester, plus answers to common questions about bouquets, subscriptions, weddings and workshops."
+  description="Free delivery in Denton, delivery across Tameside, Stockport and Manchester, and collection from the Fia Florals studio in Denton, plus answers to common questions about bouquets, subscriptions, weddings and workshops."
   schema={schema}
 >
   <section class="wrap page-hero narrow">
@@ -19,7 +19,34 @@ const schema = [{
       <h1 class="disp h2" style="font-size:clamp(42px,5vw,72px)">Delivery &amp; FAQs</h1>
       <p class="lead">Can't see your question? Call or WhatsApp {business.phone}, or <a href="/contact">send a message</a>.</p>
     </div>
+    <div class="deliv">
+      <div class="card tint stack" style="gap:14px">
+        <h2 class="disp h3">Delivery</h2>
+        <table class="zones">
+          <tbody>{delivery.zones.map((z) => <tr><th scope="row">{z.area}</th><td>{z.price}</td></tr>)}</tbody>
+        </table>
+        <p class="small">Delivery costs are confirmed with your order. Further areas on request.</p>
+      </div>
+      <div class="card tint stack" style="gap:14px">
+        <h2 class="disp h3">Good to know</h2>
+        <ul class="facts">
+          <li><b>Order {delivery.notice} ahead.</b> No same-day or next-day bouquet orders.</li>
+          <li><b>Collection</b> from my studio in Denton, at a time we agree beforehand.</li>
+          <li><b>Subscriptions</b> are delivered on a {delivery.subscriptionDays}.</li>
+          <li><b>Not happy?</b> Let me know and I'll make you a free replacement.</li>
+        </ul>
+      </div>
+    </div>
     <div class="faq">{faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
   </section>
 </Base>
-<style>.narrow { max-width: 920px; }</style>
+<style>
+  .narrow { max-width: 920px; }
+  .deliv { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; margin: 32px 0 40px; }
+  .deliv .card { border-radius: 26px; padding: 26px; }
+  .zones { width: 100%; border-collapse: collapse; }
+  .zones th, .zones td { text-align: left; padding: 10px 0; border-bottom: 1px solid #e6d2cc; font-weight: 500; color: var(--plum); }
+  .zones td { text-align: right; color: var(--brick); font-weight: 700; }
+  .facts { margin: 0; padding-left: 18px; display: grid; gap: 10px; line-height: 1.55; color: var(--text); }
+  .facts b { color: var(--plum); }
+</style>
