@@ -166,8 +166,8 @@ export const products: Product[] = [
     ],
     images: [{ src: wreath, alt: 'Two friends holding the Christmas wreaths they made at a Fia Florals workshop' }],
     kind: 'voucher',
-    primary: { legend: 'Voucher', choices: [{ label: 'Choose your amount', note: 'From £50' }] },
-    options: [{ key: 'Choose your amount', price: 'From £50', stripe: '' }],
+    primary: { legend: 'Voucher', choices: [{ label: 'Choose your amount', note: '£50 to £150' }] },
+    options: [{ key: 'Choose your amount', price: '£50–£150', stripe: '' }],
     showPalette: false,
     checkoutNote: 'Enter the amount and the recipient’s name at checkout. Your voucher code arrives by email.',
     seo: {

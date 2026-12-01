@@ -94,7 +94,7 @@ export const faqs = [
   },
   {
     q: 'How much are gift vouchers?',
-    a: 'Gift vouchers start from £50 and can be spent on bouquets, subscriptions or a workshop.',
+    a: 'Gift vouchers are from £50 to £150 and can be spent on bouquets, subscriptions or a workshop.',
   },
   {
     q: 'Can I add a card message?',
