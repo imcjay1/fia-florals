@@ -8,12 +8,29 @@ export const business = {
   tagline: 'Flowers & more',
   owner: 'Sophia',
   city: 'Manchester',
+  base: 'Denton',
+  region: 'Greater Manchester',
   phone: '07786 671051',
   phoneIntl: '+447786671051',
   email: 'fiafloralsbysophia@gmail.com',
   whatsapp: 'https://wa.me/447786671051',
   description:
     'Manchester florist making bespoke bouquets, wedding and funeral flowers, flower subscriptions and floristry workshops. Every bunch designed from scratch and handmade by Sophia.',
+};
+
+// Delivery and collection (confirmed by Sophia, Dec 2026). Prices are "from": final cost confirmed with each order.
+export const delivery = {
+  notice: '48 hours',
+  zones: [
+    { area: 'Denton', price: 'Free' },
+    { area: 'Tameside', price: 'From £5' },
+    { area: 'Stockport', price: 'From £5' },
+    { area: 'Manchester', price: 'From £7' },
+    { area: 'South Manchester', price: 'From £10' },
+    { area: 'North Manchester', price: 'From £10' },
+  ],
+  collection: 'Collection from my studio in Denton, at a time we agree beforehand.',
+  subscriptionDays: 'Friday or Monday',
 };
 
 export const socials = [

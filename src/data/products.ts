@@ -71,12 +71,12 @@ export const products: Product[] = [
     kind: 'one-off',
     primary: { legend: 'Size', choices: sizes },
     options: [
-      { key: 'Small', price: '', stripe: '' },
-      { key: 'Medium', price: '', stripe: '' },
-      { key: 'Large', price: '', stripe: '' },
+      { key: 'Small', price: '£50', stripe: '' },
+      { key: 'Medium', price: '£75', stripe: '' },
+      { key: 'Large', price: '£90', stripe: '' },
     ],
     showPalette: true,
-    checkoutNote: "At checkout you'll add the delivery address or choose collection, the date you need them and your card message.",
+    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. At checkout you'll add the address, the date you need them and your card message.",
     seo: {
       title: 'Hand-tied bouquets — flower delivery in Manchester',
       description:
@@ -102,12 +102,12 @@ export const products: Product[] = [
     kind: 'one-off',
     primary: { legend: 'Size', choices: sizes },
     options: [
-      { key: 'Small', price: '', stripe: '' },
-      { key: 'Medium', price: '', stripe: '' },
-      { key: 'Large', price: '', stripe: '' },
+      { key: 'Small', price: '£50', stripe: '' },
+      { key: 'Medium', price: '£75', stripe: '' },
+      { key: 'Large', price: '£90', stripe: '' },
     ],
     showPalette: true,
-    checkoutNote: "At checkout you'll add the delivery address or choose collection, the date you need it and your card message.",
+    checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). Free delivery in Denton, or collect from my studio in Denton. At checkout you'll add the address, the date you need it and your card message.",
     seo: {
       title: 'Vase arrangements — Manchester florist',
       description:
@@ -118,7 +118,7 @@ export const products: Product[] = [
     slug: 'flower-subscription',
     name: 'Flower subscription',
     eyebrow: 'Fresh flowers, on repeat',
-    summary: 'Weekly, fortnightly or monthly, delivered or ready to collect.',
+    summary: 'From £30 per delivery. Weekly, fortnightly or monthly, on a Friday or a Monday.',
     description: [
       'Brighten your home or elevate a workspace with seasonal blooms in rotation — set it up once and I handle the rest.',
       'Choose a hand-tied bouquet, or a vase arrangement with the vase swapped at every delivery.',
@@ -136,19 +136,19 @@ export const products: Product[] = [
       choices: [{ label: 'Weekly' }, { label: 'Fortnightly' }, { label: 'Monthly' }],
     },
     options: [
-      { key: 'Small|Weekly', price: '', stripe: '' },
-      { key: 'Small|Fortnightly', price: '', stripe: '' },
-      { key: 'Small|Monthly', price: '', stripe: '' },
-      { key: 'Medium|Weekly', price: '', stripe: '' },
-      { key: 'Medium|Fortnightly', price: '', stripe: '' },
-      { key: 'Medium|Monthly', price: '', stripe: '' },
-      { key: 'Large|Weekly', price: '', stripe: '' },
-      { key: 'Large|Fortnightly', price: '', stripe: '' },
-      { key: 'Large|Monthly', price: '', stripe: '' },
+      { key: 'Small|Weekly', price: '£30', stripe: '' },
+      { key: 'Small|Fortnightly', price: '£30', stripe: '' },
+      { key: 'Small|Monthly', price: '£30', stripe: '' },
+      { key: 'Medium|Weekly', price: '£40', stripe: '' },
+      { key: 'Medium|Fortnightly', price: '£40', stripe: '' },
+      { key: 'Medium|Monthly', price: '£40', stripe: '' },
+      { key: 'Large|Weekly', price: '£50', stripe: '' },
+      { key: 'Large|Fortnightly', price: '£50', stripe: '' },
+      { key: 'Large|Monthly', price: '£50', stripe: '' },
     ],
     showPalette: false,
     checkoutNote:
-      "At checkout you'll choose hand-tied or vase, delivery or collection, and your start date. Billing repeats automatically at the frequency you pick.",
+      "Prices are per delivery: Small £30, Medium £40, Large £50, whichever frequency you choose. Deliveries are on a Friday or a Monday, free in Denton, with collection and further delivery available. Billing repeats automatically at the frequency you pick.",
     seo: {
       title: 'Flower subscription Manchester — weekly, fortnightly or monthly',
       description:
@@ -166,8 +166,8 @@ export const products: Product[] = [
     ],
     images: [{ src: wreath, alt: 'Two friends holding the Christmas wreaths they made at a Fia Florals workshop' }],
     kind: 'voucher',
-    primary: { legend: 'Voucher', choices: [{ label: 'Choose your amount', note: 'Set at checkout' }] },
-    options: [{ key: 'Choose your amount', price: '', stripe: '' }],
+    primary: { legend: 'Voucher', choices: [{ label: 'Choose your amount', note: '£50 to £150' }] },
+    options: [{ key: 'Choose your amount', price: '£50–£150', stripe: '' }],
     showPalette: false,
     checkoutNote: 'Enter the amount and the recipient’s name at checkout. Your voucher code arrives by email.',
     seo: {
@@ -183,7 +183,7 @@ export const getProduct = (slug: string) => products.find((p) => p.slug === slug
 /** Lowest price label across a product's options, for "From £x" on cards. Empty when no prices set. */
 export const fromPrice = (p: Product) => {
   const nums = p.options
-    .map((o) => parseFloat(o.price.replace(/[^0-9.]/g, '')))
+    .map((o) => parseFloat((o.price.match(/[0-9]+(?:\.[0-9]+)?/) || [''])[0]))
     .filter((n) => !Number.isNaN(n));
   return nums.length ? `From £${Math.min(...nums).toFixed(nums.some((n) => n % 1) ? 2 : 0)}` : '';
 };
