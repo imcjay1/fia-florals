@@ -24,7 +24,12 @@ const { photos, layout = 'masonry', cols = 3, captions = true } = Astro.props;
           style={p.position ? `object-position:${p.position}` : undefined}
         />
       </div>
-      {captions && p.caption && <figcaption>{p.caption}</figcaption>}
+      {((captions && p.caption) || p.credit) && (
+        <figcaption>
+          {captions && p.caption}
+          {p.credit && <span class="credit">Photo: <a href={p.credit.url} target="_blank" rel="noopener">{p.credit.name}</a></span>}
+        </figcaption>
+      )}
     </figure>
   ))}
 </div>
@@ -42,5 +47,7 @@ const { photos, layout = 'masonry', cols = 3, captions = true } = Astro.props;
   .gallery.grid .g-item { margin: 0; }
   .gallery.grid .g-media { aspect-ratio: 4 / 5; border-radius: 22px; overflow: hidden; background: var(--blush); }
   .gallery.grid .g-media :global(img) { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .g-item figcaption .credit { display: block; font-size: 13px; color: var(--muted, #6E5457); margin-top: 2px; }
+  .g-item figcaption .credit a { color: inherit; }
   .g-item figcaption { font-size: 14.5px; line-height: 1.5; color: var(--text); padding: 10px 4px 0; }
 </style>

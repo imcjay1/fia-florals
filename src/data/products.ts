@@ -45,7 +45,8 @@ export const palettes = [
   { id: 'whites-greens', label: 'Whites & greens', a: '#F7F3EA', b: '#9DB58A' },
 ];
 
-const sizes = [{ label: 'Small' }, { label: 'Medium' }, { label: 'Large' }];
+const sizes = [{ label: 'Signature' }, { label: 'Deluxe' }, { label: 'Luxe' }];
+const subSizes = [{ label: 'Small' }, { label: 'Medium' }, { label: 'Large' }];
 
 export const products: Product[] = [
   {
@@ -71,9 +72,9 @@ export const products: Product[] = [
     kind: 'one-off',
     primary: { legend: 'Size', choices: sizes },
     options: [
-      { key: 'Small', price: '£50', stripe: 'https://buy.stripe.com/9B628rdcW0fb4K48s49AA00' },
-      { key: 'Medium', price: '£75', stripe: 'https://buy.stripe.com/5kQ8wP1uee615O8fUw9AA01' },
-      { key: 'Large', price: '£90', stripe: 'https://buy.stripe.com/7sYcN5b4Od1X90k0ZC9AA02' },
+      { key: 'Signature', price: '£50', stripe: 'https://buy.stripe.com/9B628rdcW0fb4K48s49AA00' },
+      { key: 'Deluxe', price: '£75', stripe: 'https://buy.stripe.com/5kQ8wP1uee615O8fUw9AA01' },
+      { key: 'Luxe', price: '£90', stripe: 'https://buy.stripe.com/7sYcN5b4Od1X90k0ZC9AA02' },
     ],
     showPalette: true,
     checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). At checkout you'll choose collection from my Denton studio or delivery (free in Denton, £5 to Tameside or Stockport, £7 to Manchester, £10 to North or South Manchester), then add the address, the date you need them and your card message.",
@@ -102,9 +103,9 @@ export const products: Product[] = [
     kind: 'one-off',
     primary: { legend: 'Size', choices: sizes },
     options: [
-      { key: 'Small', price: '£50', stripe: 'https://buy.stripe.com/4gM3cv3Cm1jf1xS5fS9AA03' },
-      { key: 'Medium', price: '£75', stripe: 'https://buy.stripe.com/dRm7sL7SC7HD3G04bO9AA04' },
-      { key: 'Large', price: '£90', stripe: 'https://buy.stripe.com/bJe9ATdcW9PL7Wg6jW9AA05' },
+      { key: 'Signature', price: '£50', stripe: 'https://buy.stripe.com/4gM3cv3Cm1jf1xS5fS9AA03' },
+      { key: 'Deluxe', price: '£75', stripe: 'https://buy.stripe.com/dRm7sL7SC7HD3G04bO9AA04' },
+      { key: 'Luxe', price: '£90', stripe: 'https://buy.stripe.com/bJe9ATdcW9PL7Wg6jW9AA05' },
     ],
     showPalette: true,
     checkoutNote: "Please order at least 48 hours ahead (no same-day or next-day orders). At checkout you'll choose collection from my Denton studio or delivery (free in Denton, £5 to Tameside or Stockport, £7 to Manchester, £10 to North or South Manchester), then add the address, the date you need it and your card message.",
@@ -130,7 +131,7 @@ export const products: Product[] = [
       { src: dahlia, alt: 'Dahlia and purple hydrangea subscription bouquet' },
     ],
     kind: 'subscription',
-    primary: { legend: 'Size', choices: sizes },
+    primary: { legend: 'Size', choices: subSizes },
     secondary: {
       legend: 'How often',
       choices: [{ label: 'Weekly' }, { label: 'Fortnightly' }, { label: 'Monthly' }],
@@ -148,7 +149,7 @@ export const products: Product[] = [
     ],
     showPalette: false,
     checkoutNote:
-      "Prices are per delivery: Small £30, Medium £40, Large £50, whichever frequency you choose. Deliveries are on a Friday or a Monday, free in Denton or collected from my studio. Delivery further afield starts from £5 and I'll confirm it with you after you sign up. Billing repeats automatically at the frequency you pick.",
+      "Prices are per delivery: Small £30, Medium £40, Large £50, whichever frequency you choose. Deliveries are on a Friday or a Monday, free in Denton or collected from my studio. Delivery further afield is £5 to Tameside or Stockport, £7 to Manchester and £10 to North or South Manchester, and I'll confirm it with you after you sign up. Billing repeats automatically at the frequency you pick.",
     seo: {
       title: 'Flower subscription Manchester — weekly, fortnightly or monthly',
       description:

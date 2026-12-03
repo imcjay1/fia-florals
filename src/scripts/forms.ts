@@ -1,7 +1,7 @@
 // Sends every <form data-enquiry> to Netlify Forms. Netlify stores the submission
 // and emails it to Sophia, with the customer's email as the reply-to address.
 
-const EMAIL = 'fiafloralsbysophia@gmail.com';
+const EMAIL = 'hello@fiaflorals.com';
 const PHONE = '07786 671051';
 
 function status(form: HTMLFormElement, kind: 'ok' | 'err', text: string) {
