@@ -95,7 +95,8 @@ import bqOrchidVase from '../assets/photos/bq-orchid-vase.jpg';
 import bqMauveWrap from '../assets/photos/bq-mauve-wrap.jpg';
 import bqAmaranthusGreen from '../assets/photos/bq-amaranthus-green.jpg';
 
-export type Photo = { src: ImageMetadata; alt: string; caption?: string; position?: string };
+export type Photo = { src: ImageMetadata; alt: string; caption?: string; position?: string; credit?: { name: string; url: string } };
+const hannahAmy = { name: 'Hannah Amy Photography', url: 'https://www.instagram.com/hannahamy.photography/' };
 
 export const photos = {
   // Weddings
@@ -105,8 +106,8 @@ export const photos = {
   weddingPosy: { src: weddingPosy, alt: 'Small posy of a red rose, a peach rose, pink wax flower and eucalyptus with long burgundy ribbon tails', caption: 'A bridesmaid posy with trailing burgundy ribbon.' },
   weddingCorsage: { src: weddingCorsage, alt: 'Wrist corsage of a red rose, a blush rose, pink wax flower and eucalyptus being tied on with ribbon', caption: 'Matching wrist corsage, tied on with velvet ribbon.' },
   weddingMirror: { src: weddingMirror, alt: 'Close-up of a bouquet of blush and peach roses, a red rose, pink wax flower and hydrangea in front of a gilt mirror', caption: 'Blush, peach and red roses with wax flower and hydrangea.' },
-  weddingBridesmaids: { src: weddingBridesmaids, alt: 'Bride and three bridesmaids in champagne satin holding white rose and eucalyptus bouquets on a lawn', caption: 'Trailing white rose and eucalyptus bouquets with matching bridesmaid posies.' },
-  weddingConfetti: { src: weddingConfetti, alt: 'Bride and groom walking through a confetti shower with a white rose and eucalyptus bouquet', caption: 'The confetti moment, white rose buttonhole and all.' },
+  weddingBridesmaids: { src: weddingBridesmaids, alt: 'Bride and three bridesmaids in champagne satin holding white rose and eucalyptus bouquets on a lawn', caption: 'Trailing white rose and eucalyptus bouquets with matching bridesmaid posies.', credit: hannahAmy },
+  weddingConfetti: { src: weddingConfetti, alt: 'Bride and groom walking through a confetti shower with a white rose and eucalyptus bouquet', caption: 'The confetti moment, white rose buttonhole and all.', credit: hannahAmy },
   // Dried flowers
   driedCorsageButtonhole: { src: driedCorsageButtonhole, alt: 'Dried-flower wrist corsage and buttonhole of bunny tails, pampas plumes, nigella pods, purple statice and eucalyptus', caption: 'Dried wrist corsage and buttonhole: bunny tails, pampas, nigella pods and purple statice. No wilting, so you can keep them.' },
   driedWristCorsage: { src: driedWristCorsage, alt: 'Close-up of a dried-flower wrist corsage in lilac, mauve and cream on a wrist', caption: 'Lilac, mauve and cream dried wrist corsage.' },

@@ -54,7 +54,7 @@ export const businessQuote = {
 export const faqs = [
   {
     q: 'Do you deliver or can I collect?',
-    a: 'Both. Delivery is free in Denton, from £5 to Tameside and Stockport, from £7 to Manchester and from £10 to South and North Manchester (the exact cost is confirmed with your order). Or collect from my studio in Denton at a time we agree.',
+    a: 'Both. Delivery is free in Denton, £5 to Tameside and Stockport, £7 to Manchester and £10 to South and North Manchester, added at checkout. Or collect from my studio in Denton at a time we agree.',
   },
   {
     q: 'How much notice do you need?',
@@ -62,7 +62,7 @@ export const faqs = [
   },
   {
     q: 'How much are your bouquets?',
-    a: 'Hand-tied bouquets and vase arrangements are £50 small, £75 medium and £90 large. Subscriptions are £30, £40 or £50 per delivery.',
+    a: 'Hand-tied bouquets and vase arrangements are £50 Signature, £75 Deluxe and £90 Luxe. Subscriptions are £30, £40 or £50 per delivery.',
   },
   {
     q: 'Can I choose the flowers in my bouquet?',
